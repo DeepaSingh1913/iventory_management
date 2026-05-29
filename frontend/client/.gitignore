@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# frontend build
+frontend/dist/
+frontend/build/
+
+# backend build
+backend/dist/
+backend/build/
+
+# env files
+.env
+frontend/.env
+backend/.env
+
+# logs
+*.log
+npm-debug.log*
+
+# coverage
+coverage/
+
+# uploads
+backend/uploads/
+
+# editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

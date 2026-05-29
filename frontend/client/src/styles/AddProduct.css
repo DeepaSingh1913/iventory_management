@@ -1,0 +1,156 @@
+.add-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.add-card {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.add-title {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* FORM GRID */
+.add-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* FULL WIDTH */
+.full {
+  grid-column: span 2;
+}
+
+/* INPUT */
+.add-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+/* FOCUS */
+.add-input:focus {
+  border-color: #007bff;
+}
+
+/* ERROR INPUT */
+.error-input {
+  border: 1px solid red !important;
+}
+
+/* ERROR TEXT */
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+  margin-left: 2px;
+}
+
+/* BUTTON */
+.add-button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.add-button:hover {
+  background: #0056b3;
+}
+
+/* BACK ICON */
+.back-icon-wrapper {
+  padding: 20px 30px 0;
+}
+
+.back-icon {
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-icon:hover {
+  transform: translateX(-5px);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .add-wrapper {
+    padding: 15px;
+  }
+
+  .add-card {
+    padding: 20px;
+  }
+
+  .add-form {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: span 1;
+  }
+
+  .add-button {
+    grid-column: span 1;
+  }
+
+  .add-title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .back-icon-wrapper {
+    padding: 15px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .add-card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .add-input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .add-button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .add-title {
+    font-size: 18px;
+  }
+
+}

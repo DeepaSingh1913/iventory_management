@@ -1,0 +1,173 @@
+/* MAIN CONTAINER */
+
+.admin-users-container{
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*BACK BUTTON */
+
+.back-btn{
+  width: 100%;
+  max-width: 850px;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.back-btn:hover{
+  transform: translateX(-5px);
+}
+
+/* HEADER */
+
+.admin-header{
+  width: 100%;
+  max-width: 850px;
+  margin-bottom: 25px;
+}
+
+.admin-header h2{
+  font-size: 34px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.admin-header p{
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+.header-icon{
+  color: #38bdf8;
+}
+
+/* TABLE WRAPPER */
+
+.admin-table-wrapper{
+  width: 100%;
+  max-width: 850px;
+
+  overflow-x: auto;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* 📋 TABLE */
+
+.admin-users-table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* TABLE HEAD */
+
+.admin-users-table thead{
+  background: rgba(255,255,255,0.12);
+}
+
+.admin-users-table th{
+  padding: 14px;
+  text-align: left;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* TABLE BODY */
+
+.admin-users-table td{
+  padding: 14px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.admin-users-table tbody tr{
+  transition: 0.3s;
+}
+
+.admin-users-table tbody tr:hover{
+  background: rgba(255,255,255,0.06);
+}
+
+/* 🎛 ROLE SELECT */
+
+.role-select{
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1e293b;
+  color: white;
+  outline: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* 🗑 DELETE BUTTON */
+
+.delete-btn{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  font-size: 13px;
+}
+
+.delete-btn:hover{
+  transform: scale(1.05);
+}
+
+/* DISABLED BUTTON */
+
+.disabled-btn{
+  background: gray !important;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* 📱 RESPONSIVE */
+
+@media(max-width: 768px){
+
+  .admin-users-container{
+    padding: 20px;
+  }
+
+  .admin-header h2{
+    font-size: 26px;
+  }
+
+  .admin-users-table th,
+  .admin-users-table td{
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .delete-btn{
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+
+}

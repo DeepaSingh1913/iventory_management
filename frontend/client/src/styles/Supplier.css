@@ -1,0 +1,70 @@
+@media (max-width: 768px) {
+
+  .add-wrapper {
+    padding: 15px;
+  }
+
+  .add-card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .add-form {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: span 1;
+  }
+
+  .add-button {
+    grid-column: span 1;
+  }
+
+  .add-title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .add-input {
+    width: 100%;
+    font-size: 14px;
+    padding: 11px;
+  }
+
+  textarea.add-input {
+    min-height: 100px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .add-wrapper {
+    padding: 10px;
+  }
+
+  .add-card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .add-title {
+    font-size: 18px;
+  }
+
+  .add-input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .add-button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .error-text {
+    font-size: 12px;
+  }
+
+}
